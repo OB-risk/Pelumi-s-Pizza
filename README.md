@@ -1,5 +1,3 @@
-# Pelumi-s-Pizza
-Website for my charity org
 <!DOCTYPE html>
 
 <html lang="en">
